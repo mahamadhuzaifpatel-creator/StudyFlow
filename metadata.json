@@ -1,0 +1,6 @@
+{
+  "name": "StudyFlow — Student Task Manager",
+  "description": "A clean, responsive student task manager and to-do list web application for organizing daily college assignments, exams, and academic deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
